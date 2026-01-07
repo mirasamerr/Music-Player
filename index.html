@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="music-image">
+            <img id="song-img" src="images/Billy_Joel_Piano_Man_single.jpg" alt="Piano Man Single">
+            <h1  id="song-title">Piano Man</h1>
+            <p id="song-artist" >Billy Joel</p>
+            <audio id="song">
+                <source src="mp3/Billy_Joel_-_Piano_Man_1973_(mp3.pm).mp3" type="audio/mpeg"></audio>
+                <input
+                    type="range"
+                    id="progress"
+                    value="0"
+                    min="0"
+                    max="100"
+                >
+        </div>
+        <div class="buttons">
+            <div id="back">
+                <i class="fa-solid fa-angles-left"></i>
+            </div>
+            <div id="pause">
+                <i class="fa-regular fa-circle-play"></i>
+            </div>
+            <div id="front">
+                <i class="fa-solid fa-angles-right"></i>
+            </div>
+
+            <div id="shuffle">
+                <i class="fa-solid fa-shuffle"></i>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
