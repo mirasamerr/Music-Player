@@ -11,7 +11,6 @@ const songImg = document.getElementById("song-img");
 const shuffleBtn = document.getElementById("shuffle");
 
 
-
 playBtn.addEventListener("click", () => {
   if (song.paused == true) {
     song.play();
@@ -79,7 +78,7 @@ function loadSong(index) {
 let currentSongIndex = 0;
 let isShuffling = false;
 
-shuffleBtn.addEventListener("click", () => {
+shuffleBtn.addEventListener("click", () => { 
   let randomIndex;
 
   do {
